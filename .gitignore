@@ -1,0 +1,23 @@
+# Agent repos — cloned separately, tracked independently
+bizops-sam-salesforce-agent/
+salesforce-mcp-server-by-cdata/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+dist/
+
+# Env files with secrets
+.env
+*.prp
+
+# Editor
+.vscode/
+.idea/
+
+# OS
+.DS_Store
