@@ -1,0 +1,3 @@
+[submodule "salesforce-cmdt-bootstrap"]
+	path = salesforce-cmdt-bootstrap
+	url = https://github.com/jessemenning/salesforce-cmdt-bootstrap.git
